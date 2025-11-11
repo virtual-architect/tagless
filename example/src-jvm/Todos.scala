@@ -1,0 +1,58 @@
+package ex
+
+import md.Markdown
+
+object Todos {
+  
+  // Combined content with all three views
+  val content = Markdown.^
+    <# "Todos Management"
+    < "Welcome to the todos management interface. Use this page to organize and track your tasks."
+    <## "Getting Started"
+    < "This page provides three main views for managing your todos:"
+    <+ "View Todos: See all your existing tasks"
+    <+ "Manage Todos: Perform CRUD operations on your todo items"
+    <+ "Create Todo: Add new tasks to your list"
+    <## "Features"
+    <* "Organize tasks by priority and status"
+    <* "Track completed tasks"
+    <* "Bulk operations for efficient management"
+    <* "Intuitive interface for adding new todos"
+    <### "View 1: Your Todos"
+    < "Here you can view all your todo items. Organize your tasks and track your progress."
+    <#### "Active Tasks"
+    <* "Review pull requests"
+    <* "Update documentation"
+    <* "Fix bug in authentication module"
+    <* "Prepare presentation for team meeting"
+    <#### "Completed Tasks"
+    <-- "Set up CI/CD pipeline"
+    <-- "Write unit tests for user service"
+    <-- "Deploy to staging environment"
+    <### "View 2: Manage Todos"
+    < "Create, update, or delete your todo items from this interface."
+    <#### "Available Operations"
+    <* "Create: Add a new todo item with title, description, and priority"
+    <* "Read: View details of any todo item"
+    <* "Update: Modify existing todo items including status changes"
+    <* "Delete: Remove completed or unwanted todo items"
+    <#### "Bulk Operations"
+    < "Perform operations on multiple todos at once:"
+    <-- "Mark multiple items as complete"
+    <-- "Delete all completed items"
+    <-- "Change priority for selected items"
+    <### "View 3: Create New Todo"
+    < "Add a new todo item to your list. Fill in the details below."
+    <#### "Todo Details"
+    < "Provide the following information for your new todo:"
+    <* "Title: A short, descriptive name for your task"
+    <* "Description: Detailed information about what needs to be done"
+    <* "Priority: Choose from Low, Medium, or High"
+    <* "Due Date: Optional deadline for completion"
+    <#### "Tips for Effective Todos"
+    <-- "Keep titles concise and action-oriented"
+    <-- "Break large tasks into smaller, manageable items"
+    <-- "Set realistic deadlines"
+    <-- "Review and update your todos regularly"
+
+}
