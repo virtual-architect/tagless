@@ -28,6 +28,8 @@ object Index:
       >> div(idAttr := "app")
       > div(idAttr := "welcome-content")
       >>^ Home.content
+      >>^ Todos.content
+      >>^ Contact.content
       >>^ About.content
       > scriptTag( tpe := "module", src := "/src/main.ts")
 
